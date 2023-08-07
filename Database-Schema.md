@@ -1,1 +1,1 @@
-![Untitled](https://github.com/connieoooiii/Daisy/assets/109321066/5a916e51-462d-4904-9102-4879de47f090)
+![Daisy-DB-Schema](https://github.com/connieoooiii/Daisy/assets/109321066/a41f5463-4dd0-455d-b7b1-bde0583bebe2)
