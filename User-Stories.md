@@ -86,7 +86,7 @@
     * I can all the products I have added to my shopping cart 
     * There will be a total section that will tell you how much the items in your cart will add up to 
 
-### Add an Product to Shopping Cart  
+### Add a Product to Shopping Cart  
 
 * As a logged out user, I cannot add to a shopping cart  
 * As a logged in user , I can add to my shopping card   
@@ -101,7 +101,7 @@
   * When I'm on the `/shopping-cart` page:
     * I can find the product I want to remove, and there will be a button that says remove. 
     * When I click on this button, I need to confirm that I want to remove this product 
-    * Once I have confirmed, the product should be gone from my shopping cart and my total should now be 0  
+    * Once I have confirmed, the product should be gone from my shopping cart and my total should now be updated as well 
 
 ### Editing a Product from Shopping Cart  
 
