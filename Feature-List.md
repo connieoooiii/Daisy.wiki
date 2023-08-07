@@ -1,5 +1,11 @@
 Daisy is an e-commerce site focused on selling beauty products from Asia. 
 
+### User 
+* User should be able to sign up 
+* User should be able to log in 
+* User should be able log in as a Demo User 
+* User should be able to log out 
+
 ### Products
 * Users should be able to view all Products.
 * Users should be able to create a Product.
