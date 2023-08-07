@@ -23,3 +23,6 @@ Daisy is an e-commerce site focused on selling beauty products from Asia.
 * Users should be able to create a review for a Product.
 * Users should be able to update their review for a Product.
 * Users should be able to delete their review from a Product.
+
+### Search 
+* Users can search for an item based on its title 
