@@ -10,7 +10,7 @@ Daisy is an e-commerce site focused on selling beauty products from Asia.
 * Users should be able to view all products added to their cart.
 * Users should be able to add products to their shopping cart.
 * Users should be able to remove products from their shopping cart.
-* Users should be able to preform a "transaction" to complete their purchase.
+* Users should be able to edit items in their cart 
 
 ### Reviews (third feature)
 * Users should be able to view all reviews on a Product.
